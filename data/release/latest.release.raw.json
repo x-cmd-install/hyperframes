@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/463103506",
-  "assets_url": "https://api.github.com/repos/heygen-com/hyperframes/releases/463103506/assets",
-  "upload_url": "https://uploads.github.com/repos/heygen-com/hyperframes/releases/463103506/assets{?name,label}",
-  "html_url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.1",
-  "id": 463103506,
+  "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/465162820",
+  "assets_url": "https://api.github.com/repos/heygen-com/hyperframes/releases/465162820/assets",
+  "upload_url": "https://uploads.github.com/repos/heygen-com/hyperframes/releases/465162820/assets{?name,label}",
+  "html_url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.6",
+  "id": 465162820,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORi26-c4bmmYS",
-  "tag_name": "v0.10.1",
-  "target_commitish": "0cd1822d834501ec46a786611a65c6b7e6cb7659",
-  "name": "v0.10.1",
+  "node_id": "RE_kwDORi26-c4budJE",
+  "tag_name": "v0.10.6",
+  "target_commitish": "12afa424accd46f8194c3a080339aacb22b259c2",
+  "name": "v0.10.6",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-30T07:06:25Z",
-  "updated_at": "2026-11-30T08:47:55Z",
-  "published_at": "2026-11-30T08:46:00Z",
+  "created_at": "2026-12-01T16:02:26Z",
+  "updated_at": "2026-12-01T17:54:44Z",
+  "published_at": "2026-12-01T17:52:57Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811873472",
-      "id": 811873472,
-      "node_id": "RA_kwDORi26-c4wZDTA",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818562342",
+      "id": 818562342,
+      "node_id": "RA_kwDORi26-c4wykUm",
       "name": "hyperframes-agent-plugin.json",
       "label": "",
       "uploader": {
@@ -66,16 +66,16 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 420,
-      "digest": "sha256:6846d5becf9e19cec4e467b71e4f661175004e25ce8d94ec45a30b6c965d661b",
+      "digest": "sha256:d6999f18e8ad778dc59f87c462348fcfb48d113558be55fc2e76b807e3cc9418",
       "download_count": 3,
-      "created_at": "2026-11-30T08:47:54Z",
-      "updated_at": "2026-11-30T08:47:55Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-agent-plugin.json"
+      "created_at": "2026-12-01T17:54:43Z",
+      "updated_at": "2026-12-01T17:54:44Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-agent-plugin.json"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811873466",
-      "id": 811873466,
-      "node_id": "RA_kwDORi26-c4wZDS6",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818562343",
+      "id": 818562343,
+      "node_id": "RA_kwDORi26-c4wykUn",
       "name": "hyperframes-agent-plugin.sha256",
       "label": "",
       "uploader": {
@@ -102,16 +102,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 95,
-      "digest": "sha256:a9d55518b3785655b8b7d02a65125cda3b7f70e8bf11ea8eaa1b9d291c887971",
-      "download_count": 4,
-      "created_at": "2026-11-30T08:47:54Z",
-      "updated_at": "2026-11-30T08:47:55Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-agent-plugin.sha256"
+      "digest": "sha256:bc9b856c335e1f414997d937a0464fc25c54b37db438c9aba18b6f30d2a60807",
+      "download_count": 3,
+      "created_at": "2026-12-01T17:54:43Z",
+      "updated_at": "2026-12-01T17:54:43Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-agent-plugin.sha256"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811873464",
-      "id": 811873464,
-      "node_id": "RA_kwDORi26-c4wZDS4",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818562337",
+      "id": 818562337,
+      "node_id": "RA_kwDORi26-c4wykUh",
       "name": "hyperframes-agent-plugin.zip",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 2329525,
-      "digest": "sha256:d5fb9916c8ad0bcd9938320badf0ff6d18af6b0cbe8122596cbed3787d655276",
-      "download_count": 5,
-      "created_at": "2026-11-30T08:47:54Z",
-      "updated_at": "2026-11-30T08:47:55Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-agent-plugin.zip"
+      "size": 2329976,
+      "digest": "sha256:29c08c275b2b9a9d9de6eef72708f789f16ffa6b3f3573bb5cafbbd1f0e274a3",
+      "download_count": 7,
+      "created_at": "2026-12-01T17:54:43Z",
+      "updated_at": "2026-12-01T17:54:44Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-agent-plugin.zip"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811867716",
-      "id": 811867716,
-      "node_id": "RA_kwDORi26-c4wZB5E",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818556382",
+      "id": 818556382,
+      "node_id": "RA_kwDORi26-c4wyi3e",
       "name": "hyperframes-lambda-handler.sha256",
       "label": "",
       "uploader": {
@@ -174,16 +174,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 97,
-      "digest": "sha256:a73b34c164c1d607dd968f47daa1011e37189d73029c7d614574e53b1e763b54",
-      "download_count": 2,
-      "created_at": "2026-11-30T08:46:08Z",
-      "updated_at": "2026-11-30T08:46:08Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-lambda-handler.sha256"
+      "digest": "sha256:4d82b5773ecb39b03ffcdcde4bafb4a331272b7611efdaa715b27e8047caa207",
+      "download_count": 1,
+      "created_at": "2026-12-01T17:53:04Z",
+      "updated_at": "2026-12-01T17:53:05Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-lambda-handler.sha256"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811867394",
-      "id": 811867394,
-      "node_id": "RA_kwDORi26-c4wZB0C",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818556097",
+      "id": 818556097,
+      "node_id": "RA_kwDORi26-c4wyizB",
       "name": "hyperframes-lambda-handler.zip",
       "label": "",
       "uploader": {
@@ -209,17 +209,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 132539078,
-      "digest": "sha256:b30b5f0990bd2b4d980b4b9d1f112717a956862bf3cbfdb92d507e48e3ba29dc",
+      "size": 132541380,
+      "digest": "sha256:8f9e51ce6d8808ba0e8b6eb84a19a8d30a0ab9a04dd4951184e7464c70abe190",
       "download_count": 2,
-      "created_at": "2026-11-30T08:46:02Z",
-      "updated_at": "2026-11-30T08:46:07Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-lambda-handler.zip"
+      "created_at": "2026-12-01T17:52:59Z",
+      "updated_at": "2026-12-01T17:53:04Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-lambda-handler.zip"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811867795",
-      "id": 811867795,
-      "node_id": "RA_kwDORi26-c4wZB6T",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818556455",
+      "id": 818556455,
+      "node_id": "RA_kwDORi26-c4wyi4n",
       "name": "hyperframes-lambda-video-arm64.oci.tar",
       "label": "",
       "uploader": {
@@ -245,17 +245,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 396310528,
-      "digest": "sha256:30692d41d6e56e2e3e01ebff9402b162db6ebf9f5b1c5134a2e5626ee535071b",
-      "download_count": 2,
-      "created_at": "2026-11-30T08:46:09Z",
-      "updated_at": "2026-11-30T08:46:24Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-lambda-video-arm64.oci.tar"
+      "size": 396314624,
+      "digest": "sha256:04276da927033fe5a6179cb9b3887b439c84deabcf3963486f2d6016ef49b58d",
+      "download_count": 1,
+      "created_at": "2026-12-01T17:53:06Z",
+      "updated_at": "2026-12-01T17:53:17Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-lambda-video-arm64.oci.tar"
     },
     {
-      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/811868628",
-      "id": 811868628,
-      "node_id": "RA_kwDORi26-c4wZCHU",
+      "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/assets/818557082",
+      "id": 818557082,
+      "node_id": "RA_kwDORi26-c4wyjCa",
       "name": "hyperframes-lambda-video-arm64.sha256",
       "label": "",
       "uploader": {
@@ -282,26 +282,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 105,
-      "digest": "sha256:0439dbac0e2407b4593c0810afcfcbf0d6e170d928275f429c4e4a8a9f97b6fc",
-      "download_count": 2,
-      "created_at": "2026-11-30T08:46:25Z",
-      "updated_at": "2026-11-30T08:46:25Z",
-      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.1/hyperframes-lambda-video-arm64.sha256"
+      "digest": "sha256:1849517fef44957721440a3e4064c1226d5742de7516de7484a180222c5c673b",
+      "download_count": 1,
+      "created_at": "2026-12-01T17:53:18Z",
+      "updated_at": "2026-12-01T17:53:18Z",
+      "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.6/hyperframes-lambda-video-arm64.sha256"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/heygen-com/hyperframes/tarball/v0.10.1",
-  "zipball_url": "https://api.github.com/repos/heygen-com/hyperframes/zipball/v0.10.1",
-  "body": "# HyperFrames v0.10.1\n\nReleased on 2026-11-30.\n\nA sealed preview keeps drags, presses and colour compare working when it takes the keyboard or reloads. A held clip's still shows the moment it comes on screen.\n\n## Features\n\n- **Producer:** Log a chunk's capture worker sizing ([245dc8034](https://github.com/heygen-com/hyperframes/commit/245dc803475ce87e7a7166643e28aa8d548fcf12), [#9119](https://github.com/heygen-com/hyperframes/pull/9119)).\n\n## Fixes\n\n- **Core:** `window.__hf` has one type, owned by the runtime that sets it. `HfProtocol` from `@hyperframes/engine` is now that type, so its `duration` and `seek` are optional ([766ce9277](https://github.com/heygen-com/hyperframes/commit/766ce9277389bfa111c6e9195e3f447567c85b98), [#9114](https://github.com/heygen-com/hyperframes/pull/9114)).\n- **Studio Server:** The unbuilt preview gives marked clips the ids their file stamps to ([b82851b15](https://github.com/heygen-com/hyperframes/commit/b82851b152428dc0cf0cc77d89be6ba8a4f16084), [#9133](https://github.com/heygen-com/hyperframes/pull/9133)).\n- **Studio:** A press just after a sealed preview reloads drags the selection ([782252aa8](https://github.com/heygen-com/hyperframes/commit/782252aa8d97fc24f1e3952d820da07575bb1ddb), [#9126](https://github.com/heygen-com/hyperframes/pull/9126)).\n- **Studio:** A press on an animated layer in a sealed preview starts at once ([8b80c243e](https://github.com/heygen-com/hyperframes/commit/8b80c243e9d4a6618f917612ebaf605b13b37802), [#9121](https://github.com/heygen-com/hyperframes/pull/9121)).\n- **Studio:** Colour compare holds and beat drags survive a sealed preview taking the keyboard ([f48dff59f](https://github.com/heygen-com/hyperframes/commit/f48dff59f1c5eb7f835186492577820340795fd7), [#9108](https://github.com/heygen-com/hyperframes/pull/9108)).\n- **Core:** A held clip's still goes up the moment it comes on screen, not at the copy's next poll ([426cdc0d0](https://github.com/heygen-com/hyperframes/commit/426cdc0d006ffb7f601c8917eeb7b180ec9e3f90), [#9115](https://github.com/heygen-com/hyperframes/pull/9115)).\n\n## Catalog\n\n- **Producer:** The catalog payload check passes when Google Fonts drops a connection ([78ee60511](https://github.com/heygen-com/hyperframes/commit/78ee6051161357da3371f8c2470bcd22506c7237), [#9109](https://github.com/heygen-com/hyperframes/pull/9109)).\n\n## Internal\n\n- **Studio:** The scale-resize parity row reads both second-resize bench cases ([4f241a8c6](https://github.com/heygen-com/hyperframes/commit/4f241a8c681ac65fdd45928359203ed902864075), [#9097](https://github.com/heygen-com/hyperframes/pull/9097)).\n- **Player:** A sealed sound timeout names the player's sound state and the frame's messages ([01482450f](https://github.com/heygen-com/hyperframes/commit/01482450f9e457fa79821c8bd37ed9991ec2c14d), [#9132](https://github.com/heygen-com/hyperframes/pull/9132)).\n\n## Full changelog\n\nhttps://github.com/heygen-com/hyperframes/compare/v0.10.0...v0.10.1\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/heygen-com/hyperframes/releases/463103506/reactions",
-    "total_count": 1,
-    "+1": 1,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/heygen-com/hyperframes/tarball/v0.10.6",
+  "zipball_url": "https://api.github.com/repos/heygen-com/hyperframes/zipball/v0.10.6",
+  "body": "# HyperFrames v0.10.6\n\nReleased on 2026-12-01.\n\nRenders no longer freeze on an earlier scene after a clip-path reveal, and retrying a Studio preview no longer crashes it. A failed composition script now has its own error code.\n\n## Features\n\n- **Studio:** Tooltips show their shortcut as key chips ([b77323908](https://github.com/heygen-com/hyperframes/commit/b7732390817871e6391ef80023fabe11fc22451c), [#9184](https://github.com/heygen-com/hyperframes/pull/9184)).\n\n## Fixes\n\n- **Engine:** A render no longer repeats an earlier scene's frame through a still stretch after a clip-path reveal ([9292cfb86](https://github.com/heygen-com/hyperframes/commit/9292cfb86624269835ee4ed1ebcb9e64dbcfda1c), [#9190](https://github.com/heygen-com/hyperframes/pull/9190)).\n- **Studio:** Retrying or reopening a preview no longer crashes it before the composition loads ([3b865147a](https://github.com/heygen-com/hyperframes/commit/3b865147aa39e9e99a2eb8a323cfaf71fbc16526), [#9188](https://github.com/heygen-com/hyperframes/pull/9188)).\n- **Producer:** Give a failed composition script its own error code ([dee838948](https://github.com/heygen-com/hyperframes/commit/dee838948d148b4f4265b6c643bcf4fb5ec33e2e), [#9178](https://github.com/heygen-com/hyperframes/pull/9178)).\n- **CLI:** Check bounds its transition samples, face lookups and network rechecks ([14d9001fb](https://github.com/heygen-com/hyperframes/commit/14d9001fb2bf482e46e598266f8108c7002860e2), [#9183](https://github.com/heygen-com/hyperframes/pull/9183)).\n- **Producer:** Log failedPhase and errorCode on render failure ([b36851301](https://github.com/heygen-com/hyperframes/commit/b36851301c7f82a8584d1162582eadae6df1f5bf), [#9186](https://github.com/heygen-com/hyperframes/pull/9186)).\n- **Studio:** Keep sealed preview Escape deselects across re-arm and resync ([4f6d0cd28](https://github.com/heygen-com/hyperframes/commit/4f6d0cd28b63450f0e8044f48b4a15adfed314e2), [#9185](https://github.com/heygen-com/hyperframes/pull/9185)).\n\n## Full changelog\n\nhttps://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6\n"
 }
