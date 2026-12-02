@@ -2,113 +2,113 @@ about:
   description: "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
   license: Apache-2.0
   homepage: https://hyperframes.studio
-  head: f298d23
+  head: ad6db11
   archived: false
-  latestVersion: "v0.10.6"
-  latestRelease: "v0.10.6"
-  latestPrerelease: "v0.8.190-hdr.2"
-  collectedAt: 2026-12-01T18:38:35Z
+  latestVersion: "v0.10.11-alpha.0"
+  latestRelease: "v0.10.10"
+  latestPrerelease: "v0.10.11-alpha.0"
+  collectedAt: 2026-12-02T23:04:48Z
 timeline:
   created: 2026-03-10
-  lastCommit: 2026-12-01
-  lastVersion: 2026-12-01
-  lastRelease: 2026-12-01
-  lastPrerelease: 2026-11-18
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 2026-12-02
 popularity:
-  star: 93992
-  watcher: 215
-  fork: 8797
-  release: 693
+  star: 94759
+  watcher: 216
+  fork: 8897
+  release: 698
   contributor: 187
-  pullRequest: 8402
-  issue: 746
+  pullRequest: 8480
+  issue: 752
 language:
-  TypeScript: 51220881
-  JavaScript: 4984775
-  Shell: 67419
-  CSS: 61107
+  TypeScript: 52324377
+  JavaScript: 5038912
+  CSS: 79275
+  Shell: 68822
   Python: 45266
   Dockerfile: 18646
   HCL: 13748
   PowerShell: 4115
-totalBytes: 56415957
+totalBytes: 57593161
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 100
-    mergedPR: 1781
-    openPR: 156
-    closedIssue: 50
-    openIssue: 81
-    commit: 1557
+    mergedPR: 1797
+    openPR: 151
+    closedIssue: 51
+    openIssue: 82
+    commit: 1637
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 100
-    mergedPR: 3245
-    openPR: 182
-    closedIssue: 216
-    openIssue: 119
-    commit: 3086
+    mergedPR: 3287
+    openPR: 176
+    closedIssue: 215
+    openIssue: 122
+    commit: 3166
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 100
-    mergedPR: 4168
-    openPR: 186
-    closedIssue: 281
-    openIssue: 130
-    commit: 4133
-  last180d:
-    since: 2026-06-04
-    release: 100
-    mergedPR: 5703
-    openPR: 186
-    closedIssue: 491
+    mergedPR: 4244
+    openPR: 179
+    closedIssue: 282
     openIssue: 133
-    commit: 6416
+    commit: 4213
+  last180d:
+    since: 2026-06-05
+    release: 100
+    mergedPR: 5770
+    openPR: 179
+    closedIssue: 492
+    openIssue: 136
+    commit: 6496
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 6510
-    openPR: 186
-    closedIssue: 612
-    openIssue: 134
-    commit: 7787
+    mergedPR: 6590
+    openPR: 179
+    closedIssue: 615
+    openIssue: 137
+    commit: 7867
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 6510
-    openPR: 186
-    closedIssue: 612
-    openIssue: 134
-    commit: 8398
+    mergedPR: 6590
+    openPR: 179
+    closedIssue: 615
+    openIssue: 137
+    commit: 8478
 total:
-  release: 693
-  mergedPR: 6517
-  openPR: 191
-  closedIssue: 612
-  openIssue: 134
-  commit: 8398
+  release: 698
+  mergedPR: 6597
+  openPR: 184
+  closedIssue: 615
+  openIssue: 137
+  commit: 8478
 ---
 path: /home/runner/.x-repo/github.com/heygen-com/hyperframes
-collectedAt: 2026-12-01T18:39:24Z
+collectedAt: 2026-12-02T23:05:37Z
 loc:
   TypeScript:
-    code: 991728
-    comments: 87700
-    blanks: 97234
-    files: 5093
+    code: 1016758
+    comments: 88275
+    blanks: 99087
+    files: 5198
   JavaScript:
-    code: 206130
-    comments: 7895
-    blanks: 8313
-    files: 585
+    code: 207441
+    comments: 7944
+    blanks: 8378
+    files: 588
   Tsx:
-    code: 126663
+    code: 128657
     comments: 8081
-    blanks: 10401
-    files: 617
+    blanks: 10568
+    files: 625
   Json:
-    code: 74065
+    code: 74070
     comments: 0
     blanks: 47
     files: 1154
@@ -122,20 +122,20 @@ loc:
     comments: 576
     blanks: 158
     files: 13
+  Css:
+    code: 4147
+    comments: 366
+    blanks: 499
+    files: 15
   Svg:
     code: 4135
     comments: 33
     blanks: 536
     files: 65
-  Css:
-    code: 3415
-    comments: 356
-    blanks: 488
-    files: 15
   Sh:
-    code: 2803
-    comments: 620
-    blanks: 328
+    code: 2817
+    comments: 627
+    blanks: 330
     files: 29
   Yaml:
     code: 1007
@@ -158,26 +158,26 @@ loc:
     blanks: 28
     files: 4
   PowerShell:
-    code: 70
-    comments: 6
+    code: 84
+    comments: 7
     blanks: 2
     files: 2
   Markdown:
     code: 0
-    comments: 30863
-    blanks: 12407
-    files: 814
+    comments: 30971
+    blanks: 12453
+    files: 818
   Text:
     code: 0
     comments: 11709
     blanks: 2735
     files: 72
 total:
-  code: 1706058
-  comments: 169582
-  blanks: 150361
-  files: 9447
+  code: 1735149
+  comments: 170333
+  blanks: 152505
+  files: 9567
 ---
 
 ---
-{"id":465162820,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORi26-c4budJE","tag_name":"v0.10.6","target_commitish":"12afa424accd46f8194c3a080339aacb22b259c2","name":"v0.10.6","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T16:02:26Z","updated_at":"2026-12-01T17:54:44Z","published_at":"2026-12-01T17:52:57Z","assets":[{"id":818562342,"node_id":"RA_kwDORi26-c4wykUm","name":"hyperframes-agent-plugin.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":420,"digest":"sha256:d6999f18e8ad778dc59f87c462348fcfb48d113558be55fc2e76b807e3cc9418","download_count":3,"created_at":"2026-12-01T17:54:43Z","updated_at":"2026-12-01T17:54:44Z"},{"id":818562343,"node_id":"RA_kwDORi26-c4wykUn","name":"hyperframes-agent-plugin.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":95,"digest":"sha256:bc9b856c335e1f414997d937a0464fc25c54b37db438c9aba18b6f30d2a60807","download_count":3,"created_at":"2026-12-01T17:54:43Z","updated_at":"2026-12-01T17:54:43Z"},{"id":818562337,"node_id":"RA_kwDORi26-c4wykUh","name":"hyperframes-agent-plugin.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":2329976,"digest":"sha256:29c08c275b2b9a9d9de6eef72708f789f16ffa6b3f3573bb5cafbbd1f0e274a3","download_count":7,"created_at":"2026-12-01T17:54:43Z","updated_at":"2026-12-01T17:54:44Z"},{"id":818556382,"node_id":"RA_kwDORi26-c4wyi3e","name":"hyperframes-lambda-handler.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":97,"digest":"sha256:4d82b5773ecb39b03ffcdcde4bafb4a331272b7611efdaa715b27e8047caa207","download_count":1,"created_at":"2026-12-01T17:53:04Z","updated_at":"2026-12-01T17:53:05Z"},{"id":818556097,"node_id":"RA_kwDORi26-c4wyizB","name":"hyperframes-lambda-handler.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":132541380,"digest":"sha256:8f9e51ce6d8808ba0e8b6eb84a19a8d30a0ab9a04dd4951184e7464c70abe190","download_count":2,"created_at":"2026-12-01T17:52:59Z","updated_at":"2026-12-01T17:53:04Z"},{"id":818556455,"node_id":"RA_kwDORi26-c4wyi4n","name":"hyperframes-lambda-video-arm64.oci.tar","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":396314624,"digest":"sha256:04276da927033fe5a6179cb9b3887b439c84deabcf3963486f2d6016ef49b58d","download_count":1,"created_at":"2026-12-01T17:53:06Z","updated_at":"2026-12-01T17:53:17Z"},{"id":818557082,"node_id":"RA_kwDORi26-c4wyjCa","name":"hyperframes-lambda-video-arm64.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:1849517fef44957721440a3e4064c1226d5742de7516de7484a180222c5c673b","download_count":1,"created_at":"2026-12-01T17:53:18Z","updated_at":"2026-12-01T17:53:18Z"}],"body":"# HyperFrames v0.10.6\n\nReleased on 2026-12-01.\n\nRenders no longer freeze on an earlier scene after a clip-path reveal, and retrying a Studio preview no longer crashes it. A failed composition script now has its own error code.\n\n## Features\n\n- **Studio:** Tooltips show their shortcut as key chips ([b77323908](https://github.com/heygen-com/hyperframes/commit/b7732390817871e6391ef80023fabe11fc22451c), [#9184](https://github.com/heygen-com/hyperframes/pull/9184)).\n\n## Fixes\n\n- **Engine:** A render no longer repeats an earlier scene's frame through a still stretch after a clip-path reveal ([9292cfb86](https://github.com/heygen-com/hyperframes/commit/9292cfb86624269835ee4ed1ebcb9e64dbcfda1c), [#9190](https://github.com/heygen-com/hyperframes/pull/9190)).\n- **Studio:** Retrying or reopening a preview no longer crashes it before the composition loads ([3b865147a](https://github.com/heygen-com/hyperframes/commit/3b865147aa39e9e99a2eb8a323cfaf71fbc16526), [#9188](https://github.com/heygen-com/hyperframes/pull/9188)).\n- **Producer:** Give a failed composition script its own error code ([dee838948](https://github.com/heygen-com/hyperframes/commit/dee838948d148b4f4265b6c643bcf4fb5ec33e2e), [#9178](https://github.com/heygen-com/hyperframes/pull/9178)).\n- **CLI:** Check bounds its transition samples, face lookups and network rechecks ([14d9001fb](https://github.com/heygen-com/hyperframes/commit/14d9001fb2bf482e46e598266f8108c7002860e2), [#9183](https://github.com/heygen-com/hyperframes/pull/9183)).\n- **Producer:** Log failedPhase and errorCode on render failure ([b36851301](https://github.com/heygen-com/hyperframes/commit/b36851301c7f82a8584d1162582eadae6df1f5bf), [#9186](https://github.com/heygen-com/hyperframes/pull/9186)).\n- **Studio:** Keep sealed preview Escape deselects across re-arm and resync ([4f6d0cd28](https://github.com/heygen-com/hyperframes/commit/4f6d0cd28b63450f0e8044f48b4a15adfed314e2), [#9185](https://github.com/heygen-com/hyperframes/pull/9185)).\n\n## Full changelog\n\nhttps://github.com/heygen-com/hyperframes/compare/v0.10.5...v0.10.6\n"}
+{"id":466448906,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORi26-c4bzXIK","tag_name":"v0.10.10","target_commitish":"792b8494b922c6748f8617c8e858ef8d9f2aaa83","name":"v0.10.10","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T13:53:32Z","updated_at":"2026-12-02T14:45:06Z","published_at":"2026-12-02T14:43:07Z","assets":[{"id":822679149,"node_id":"RA_kwDORi26-c4xCRZt","name":"hyperframes-agent-plugin.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":421,"digest":"sha256:ba8e1a08698f3455a2359a83f27d732cf748ed97ef2f7d2b1b1291cf668431b8","download_count":16,"created_at":"2026-12-02T14:45:06Z","updated_at":"2026-12-02T14:45:06Z"},{"id":822679154,"node_id":"RA_kwDORi26-c4xCRZy","name":"hyperframes-agent-plugin.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":95,"digest":"sha256:814f4056873df06e6aa60f9c7c416184ffbb9160c43fbccf7e7ee707e7f454be","download_count":14,"created_at":"2026-12-02T14:45:06Z","updated_at":"2026-12-02T14:45:06Z"},{"id":822679151,"node_id":"RA_kwDORi26-c4xCRZv","name":"hyperframes-agent-plugin.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":2330473,"digest":"sha256:c633b1fd6f8c156f187dacd30ed07f53415a15598660246fbcd29781604c5c3d","download_count":54,"created_at":"2026-12-02T14:45:06Z","updated_at":"2026-12-02T14:45:06Z"},{"id":822671452,"node_id":"RA_kwDORi26-c4xCPhc","name":"hyperframes-lambda-handler.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":97,"digest":"sha256:0c90836660528b5c4ea97d4977a734edc0ab45c078c28a9eb177f18aed285072","download_count":1,"created_at":"2026-12-02T14:43:16Z","updated_at":"2026-12-02T14:43:16Z"},{"id":822671030,"node_id":"RA_kwDORi26-c4xCPa2","name":"hyperframes-lambda-handler.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":132545808,"digest":"sha256:96ae514139c39eb8e06c8aa2c6cb2c5d09995f1bf5a3eba97bc9dd07c9ad759b","download_count":12,"created_at":"2026-12-02T14:43:09Z","updated_at":"2026-12-02T14:43:15Z"},{"id":822671551,"node_id":"RA_kwDORi26-c4xCPi_","name":"hyperframes-lambda-video-arm64.oci.tar","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":396322304,"digest":"sha256:f7bacf08eb89ccab657b551e97705ac39ba75b6749d318b22b5171a651650485","download_count":9,"created_at":"2026-12-02T14:43:17Z","updated_at":"2026-12-02T14:43:32Z"},{"id":822672587,"node_id":"RA_kwDORi26-c4xCPzL","name":"hyperframes-lambda-video-arm64.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:5cf07d5b86b3868a927bf63097fc93aa480f06bb4e8eb6b3235d4852e4c568c0","download_count":1,"created_at":"2026-12-02T14:43:33Z","updated_at":"2026-12-02T14:43:33Z"}],"body":"# HyperFrames v0.10.10\n\nReleased on 2026-12-02.\n\nStudio keeps its preview copies working on Windows PCs where PowerShell is blocked, and keeps the length of films two hours or longer. Renders that will not fit on disk stream their frames instead.\n\n## Fixes\n\n- **Parsers:** Keep composition roots on delete and skip inner roots in timeline ([0940201e8](https://github.com/heygen-com/hyperframes/commit/0940201e8bdb33ffba70453a8a91de98d60be20d), [#9223](https://github.com/heygen-com/hyperframes/pull/9223)).\n- **Studio:** A film that declares two hours or more keeps its length in the player ([acaf57775](https://github.com/heygen-com/hyperframes/commit/acaf57775f42b9d7b28b0988107f4ed2c548d23f), [#9250](https://github.com/heygen-com/hyperframes/pull/9250)).\n- **Producer:** A render whose frames will not fit on disk streams them on one worker ([61e8dc9f4](https://github.com/heygen-com/hyperframes/commit/61e8dc9f4d28a15610aa81b9e3faec816cb04e0a), [#9259](https://github.com/heygen-com/hyperframes/pull/9259)).\n- **CLI:** The project server leaves out pictures the run itself saved ([8ced9b367](https://github.com/heygen-com/hyperframes/commit/8ced9b3677b8dbba356ce2207810b4c9ca9009b4), [#9086](https://github.com/heygen-com/hyperframes/pull/9086)).\n\n## Performance\n\n- **Studio:** Sealed timeline reads during a scrub run about once every 200 ms ([db90969ec](https://github.com/heygen-com/hyperframes/commit/db90969ec412e6f9eecd2742ce0182bf7d5248dc), [#9258](https://github.com/heygen-com/hyperframes/pull/9258)).\n\n## Internal\n\n- **Studio Server:** The waveform route tests pass in any order ([ba96ffb86](https://github.com/heygen-com/hyperframes/commit/ba96ffb864129e90697145d884924d984d7e9ec6), [#9254](https://github.com/heygen-com/hyperframes/pull/9254)).\n\n## Full changelog\n\nhttps://github.com/heygen-com/hyperframes/compare/v0.10.9...v0.10.10\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
