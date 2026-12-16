@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 421,
       "digest": "sha256:3568853307312b0b53cf4d568141a8c2ac14a02933c2a7d0af7ecdcd8c7b28ef",
-      "download_count": 72,
+      "download_count": 222,
       "created_at": "2026-12-15T11:24:31Z",
       "updated_at": "2026-12-15T11:24:32Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-agent-plugin.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:139958b00e723c2cc1504ab0cedd6e03f60599b6aed2a23a5d890785aeacfd68",
-      "download_count": 27,
+      "download_count": 67,
       "created_at": "2026-12-15T11:24:31Z",
       "updated_at": "2026-12-15T11:24:31Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-agent-plugin.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2351953,
       "digest": "sha256:fdf0157c51150d9d6fdbf6c185021404430b4b12303a54243d48a4d7fc63340a",
-      "download_count": 110,
+      "download_count": 293,
       "created_at": "2026-12-15T11:24:31Z",
       "updated_at": "2026-12-15T11:24:32Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-agent-plugin.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:d235535461d493297ddcf72e4d6c5ca024189a0ed01ff56f7c576f908913e22c",
-      "download_count": 14,
+      "download_count": 23,
       "created_at": "2026-12-15T11:08:12Z",
       "updated_at": "2026-12-15T11:08:13Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-lambda-handler.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 132524539,
       "digest": "sha256:5894efe3ecf6a5d7c30d7a684e4216103fb5b63566366d467a0bb4df5c5f955c",
-      "download_count": 32,
+      "download_count": 123,
       "created_at": "2026-12-15T11:08:05Z",
       "updated_at": "2026-12-15T11:08:11Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-lambda-handler.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 396365312,
       "digest": "sha256:4ebea2ffbd6365687156b3771e9a0c081eb2dd88e27555653e8edf3ccad6cb47",
-      "download_count": 18,
+      "download_count": 39,
       "created_at": "2026-12-15T11:08:14Z",
       "updated_at": "2026-12-15T11:08:29Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-lambda-video-arm64.oci.tar"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:fc1ce0aa6856a39bff1d96d0f969a3ac631373e4860c649e518e4646ed8ff38e",
-      "download_count": 13,
+      "download_count": 24,
       "created_at": "2026-12-15T11:08:30Z",
       "updated_at": "2026-12-15T11:08:30Z",
       "browser_download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.46/hyperframes-lambda-video-arm64.sha256"
