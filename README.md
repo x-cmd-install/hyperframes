@@ -14,14 +14,14 @@ x install hyperframes
 
 ## Code insight
 
-Total: **1,626,702** lines of code across **9094** files in the top 5 languages.
+Total: **1,632,418** lines of code across **9114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,124,901 | 90,556 | 108,054 | 5676 |
-| JavaScript | 218,383 | 8,345 | 8,990 | 642 |
-| Tsx | 131,394 | 8,096 | 10,835 | 635 |
-| Json | 75,834 | 0 | 51 | 1166 |
+| TypeScript | 1,130,216 | 90,618 | 108,487 | 5696 |
+| JavaScript | 218,463 | 8,352 | 8,994 | 642 |
+| Tsx | 131,696 | 8,105 | 10,855 | 635 |
+| Json | 75,853 | 0 | 51 | 1166 |
 | Html | 57,029 | 10,736 | 2,520 | 975 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,626,702** lines of code across **9094** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.46` (2026-12-15)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 109,264 · **Forks**: 10,178 · **Open issues**: 840 · **Contributors**: 219
+- **Stars**: 109,753 · **Forks**: 10,222 · **Open issues**: 840 · **Contributors**: 226
 
 ## Totals (cumulative)
 
-- **Releases**: 734 · **Merged PRs**: 7393 · **Open PRs**: 223 · **Closed issues**: 739 · **Open issues**: 101 · **Commits**: 9273
+- **Releases**: 734 · **Merged PRs**: 7464 · **Open PRs**: 175 · **Closed issues**: 749 · **Open issues**: 91 · **Commits**: 9344
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 93 | 1740 | 186 | 96 | 54 | 1668 |
-| last60d | 2026-10-18 | 100 | 3480 | 214 | 231 | 87 | 3505 |
-| 90d | 2026-09-18 | 100 | 4722 | 220 | 369 | 97 | 4655 |
-| last180d | 2026-06-20 | 100 | 6296 | 222 | 589 | 100 | 6993 |
-| 360d | 2025-12-22 | 100 | 7386 | 222 | 739 | 101 | 8662 |
-| last720d | 2024-12-27 | 100 | 7386 | 222 | 739 | 101 | 9273 |
+| 30d | 2026-11-18 | 89 | 1723 | 138 | 96 | 51 | 1739 |
+| last60d | 2026-10-19 | 100 | 3508 | 166 | 240 | 75 | 3576 |
+| 90d | 2026-09-19 | 100 | 4731 | 172 | 379 | 87 | 4726 |
+| last180d | 2026-06-21 | 100 | 6360 | 174 | 596 | 90 | 7064 |
+| 360d | 2025-12-23 | 100 | 7457 | 174 | 749 | 91 | 8733 |
+| last720d | 2024-12-28 | 100 | 7457 | 174 | 749 | 91 | 9344 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for hyperframes lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:40:40Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:05:17Z._
