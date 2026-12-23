@@ -14,14 +14,14 @@ x install hyperframes
 
 ## Code insight
 
-Total: **1,664,200** lines of code across **9276** files in the top 5 languages.
+Total: **1,673,009** lines of code across **9308** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,157,954 | 90,894 | 110,727 | 5825 |
-| JavaScript | 219,690 | 8,399 | 9,063 | 649 |
-| Tsx | 133,854 | 8,082 | 11,016 | 653 |
-| Json | 76,282 | 0 | 51 | 1172 |
+| TypeScript | 1,164,653 | 91,111 | 111,284 | 5849 |
+| JavaScript | 220,758 | 8,437 | 9,117 | 655 |
+| Tsx | 134,886 | 8,116 | 11,112 | 655 |
+| Json | 76,288 | 0 | 51 | 1172 |
 | Html | 57,242 | 10,777 | 2,520 | 977 |
 
 ## Source
@@ -32,40 +32,40 @@ Total: **1,664,200** lines of code across **9276** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.10.60` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Latest**: `v0.10.63` (2026-12-22)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 111,697 · **Forks**: 10,487 · **Open issues**: 862 · **Contributors**: 228
+- **Stars**: 112,408 · **Forks**: 10,568 · **Open issues**: 864 · **Contributors**: 228
 
 ## Totals (cumulative)
 
-- **Releases**: 745 · **Merged PRs**: 7635 · **Open PRs**: 203 · **Closed issues**: 762 · **Open issues**: 100 · **Commits**: 9515
+- **Releases**: 748 · **Merged PRs**: 7714 · **Open PRs**: 217 · **Closed issues**: 762 · **Open issues**: 102 · **Commits**: 9594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 84 | 1623 | 165 | 87 | 54 | 1326 |
-| last60d | 2026-10-23 | 100 | 3509 | 191 | 236 | 84 | 3182 |
-| 90d | 2026-09-23 | 100 | 4786 | 199 | 383 | 96 | 4638 |
-| last180d | 2026-06-25 | 100 | 6466 | 202 | 592 | 99 | 7109 |
-| 360d | 2025-12-27 | 100 | 7628 | 202 | 762 | 100 | 8904 |
-| last720d | 2025-01-01 | 100 | 7628 | 202 | 762 | 100 | 9515 |
+| 30d | 2026-11-23 | 83 | 1631 | 178 | 86 | 56 | 1405 |
+| last60d | 2026-10-24 | 100 | 3524 | 205 | 218 | 86 | 3261 |
+| 90d | 2026-09-24 | 100 | 4816 | 213 | 373 | 98 | 4717 |
+| last180d | 2026-06-26 | 100 | 6528 | 216 | 588 | 101 | 7188 |
+| 360d | 2025-12-28 | 100 | 7707 | 216 | 762 | 102 | 8983 |
+| last720d | 2025-01-02 | 100 | 7707 | 216 | 762 | 102 | 9594 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [hyperframes-agent-plugin.json](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-agent-plugin.json) | 421 B | `other` |
-| [hyperframes-agent-plugin.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-agent-plugin.sha256) | 95 B | `other` |
-| [hyperframes-agent-plugin.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-agent-plugin.zip) | 2.2 MiB | `other` |
-| [hyperframes-lambda-handler.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-lambda-handler.sha256) | 97 B | `other` |
-| [hyperframes-lambda-handler.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-lambda-handler.zip) | 126.4 MiB | `other` |
-| [hyperframes-lambda-video-arm64.oci.tar](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-lambda-video-arm64.oci.tar) | 378.0 MiB | `other` |
-| [hyperframes-lambda-video-arm64.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.60/hyperframes-lambda-video-arm64.sha256) | 105 B | `other` |
+| [hyperframes-agent-plugin.json](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-agent-plugin.json) | 421 B | `other` |
+| [hyperframes-agent-plugin.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-agent-plugin.sha256) | 95 B | `other` |
+| [hyperframes-agent-plugin.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-agent-plugin.zip) | 2.2 MiB | `other` |
+| [hyperframes-lambda-handler.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-lambda-handler.sha256) | 97 B | `other` |
+| [hyperframes-lambda-handler.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-lambda-handler.zip) | 126.4 MiB | `other` |
+| [hyperframes-lambda-video-arm64.oci.tar](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-lambda-video-arm64.oci.tar) | 378.0 MiB | `other` |
+| [hyperframes-lambda-video-arm64.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.63/hyperframes-lambda-video-arm64.sha256) | 105 B | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for hyperframes lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:53:58Z._
