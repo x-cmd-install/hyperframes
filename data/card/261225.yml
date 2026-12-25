@@ -1,0 +1,198 @@
+about:
+  description: "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+  license: Apache-2.0
+  homepage: https://hyperframes.studio
+  head: f2bb82f
+  archived: false
+  latestVersion: "v0.10.70"
+  latestRelease: "v0.10.70"
+  latestPrerelease: "v0.10.11-alpha.2"
+  collectedAt: 2026-12-25T06:45:23Z
+timeline:
+  created: 2026-03-10
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
+  lastPrerelease: 2026-12-03
+popularity:
+  star: 113522
+  watcher: 253
+  fork: 10730
+  release: 755
+  contributor: 228
+  pullRequest: 9926
+  issue: 876
+language:
+  TypeScript: 59733258
+  JavaScript: 5666307
+  CSS: 115335
+  Shell: 70599
+  Python: 63146
+  Dockerfile: 18821
+  HCL: 13748
+  PowerShell: 7097
+  GLSL: 4889
+totalBytes: 65693200
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 82
+    mergedPR: 1495
+    openPR: 205
+    closedIssue: 86
+    openIssue: 64
+    commit: 1498
+  last60d:
+    since: 2026-10-26
+    release: 100
+    mergedPR: 3432
+    openPR: 232
+    closedIssue: 194
+    openIssue: 93
+    commit: 3354
+  last90d:
+    since: 2026-09-26
+    release: 100
+    mergedPR: 4824
+    openPR: 240
+    closedIssue: 372
+    openIssue: 108
+    commit: 4810
+  last180d:
+    since: 2026-06-28
+    release: 100
+    mergedPR: 6603
+    openPR: 243
+    closedIssue: 588
+    openIssue: 111
+    commit: 7281
+  last360d:
+    since: 2025-12-30
+    release: 100
+    mergedPR: 7800
+    openPR: 243
+    closedIssue: 764
+    openIssue: 112
+    commit: 9076
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 7800
+    openPR: 243
+    closedIssue: 764
+    openIssue: 112
+    commit: 9687
+total:
+  release: 755
+  mergedPR: 7807
+  openPR: 244
+  closedIssue: 764
+  openIssue: 112
+  commit: 9687
+---
+path: /home/runner/.x-repo/github.com/heygen-com/hyperframes
+collectedAt: 2026-12-25T06:46:19Z
+loc:
+  TypeScript:
+    code: 1179035
+    comments: 91477
+    blanks: 112379
+    files: 5889
+  JavaScript:
+    code: 220984
+    comments: 8452
+    blanks: 9129
+    files: 655
+  Tsx:
+    code: 135283
+    comments: 8118
+    blanks: 11153
+    files: 655
+  Json:
+    code: 76302
+    comments: 0
+    blanks: 51
+    files: 1172
+  Html:
+    code: 57242
+    comments: 10777
+    blanks: 2520
+    files: 977
+  Css:
+    code: 4804
+    comments: 375
+    blanks: 543
+    files: 19
+  Jsx:
+    code: 4203
+    comments: 578
+    blanks: 159
+    files: 13
+  Svg:
+    code: 4138
+    comments: 33
+    blanks: 536
+    files: 68
+  Sh:
+    code: 2832
+    comments: 630
+    blanks: 336
+    files: 30
+  Python:
+    code: 1267
+    comments: 75
+    blanks: 213
+    files: 12
+  Yaml:
+    code: 1163
+    comments: 110
+    blanks: 42
+    files: 5
+  Hcl:
+    code: 264
+    comments: 55
+    blanks: 44
+    files: 5
+  Dockerfile:
+    code: 263
+    comments: 111
+    blanks: 28
+    files: 6
+  PowerShell:
+    code: 120
+    comments: 9
+    blanks: 0
+    files: 1
+  Glsl:
+    code: 93
+    comments: 0
+    blanks: 0
+    files: 1
+  AWK:
+    code: 18
+    comments: 1
+    blanks: 0
+    files: 1
+  Toml:
+    code: 2
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 32709
+    blanks: 13168
+    files: 887
+  Text:
+    code: 0
+    comments: 12128
+    blanks: 2790
+    files: 78
+total:
+  code: 1927656
+  comments: 176470
+  blanks: 167973
+  files: 10475
+---
+
+---
