@@ -14,14 +14,14 @@ x install hyperframes
 
 ## 代码洞察
 
-合计: **1,745,546** 行代码（覆盖前 5 种语言、共 **9485** 个文件）。
+合计: **1,748,527** 行代码（覆盖前 5 种语言、共 **9495** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 1,227,218 | 91,680 | 115,630 | 6008 |
-| JavaScript | 225,975 | 8,563 | 9,365 | 665 |
-| Tsx | 139,292 | 8,071 | 11,340 | 661 |
-| Json | 76,354 | 0 | 51 | 1173 |
+| TypeScript | 1,229,505 | 91,781 | 115,874 | 6015 |
+| JavaScript | 226,501 | 8,572 | 9,371 | 668 |
+| Tsx | 139,444 | 8,073 | 11,361 | 661 |
+| Json | 76,370 | 0 | 51 | 1173 |
 | Html | 57,282 | 12,651 | 2,504 | 978 |
 
 ## 源代码
@@ -32,40 +32,40 @@ x install hyperframes
 
 ## 发布
 
-- **最新版本**: `v0.10.85` (2026-12-31)
-- **最近提交**: 2027-01-01
+- **最新版本**: `v0.10.87` (2027-01-02)
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 117,756 · **Fork**: 11,537 · **开放 issue**: 931 · **贡献者**: 277
+- **Star**: 118,394 · **Fork**: 11,663 · **开放 issue**: 936 · **贡献者**: 281
 
 ## 累计统计
 
-- **发布数**: 770 · **已合并 PR**: 8267 · **开放 PR**: 173 · **已关闭 issue**: 841 · **开放 issue**: 90 · **提交数**: 10147
+- **发布数**: 772 · **已合并 PR**: 8331 · **开放 PR**: 149 · **已关闭 issue**: 874 · **开放 issue**: 62 · **提交数**: 10211
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 76 | 1592 | 134 | 130 | 49 | 1876 |
-| last60d | 2026-11-02 | 100 | 3461 | 159 | 241 | 71 | 4046 |
-| 90d | 2026-10-03 | 100 | 4964 | 170 | 431 | 85 | 5635 |
-| last180d | 2026-07-05 | 100 | 6945 | 173 | 649 | 89 | 9083 |
-| 360d | 2026-01-06 | 100 | 8267 | 173 | 841 | 90 | 11862 |
-| last720d | 2025-01-11 | 100 | 8267 | 173 | 841 | 90 | 10147 |
+| 30d | 2026-12-03 | 74 | 1604 | 117 | 150 | 30 | 1947 |
+| last60d | 2026-11-03 | 100 | 3477 | 137 | 267 | 48 | 4117 |
+| 90d | 2026-10-04 | 100 | 4976 | 146 | 458 | 57 | 5706 |
+| last180d | 2026-07-06 | 100 | 6973 | 149 | 680 | 61 | 9154 |
+| 360d | 2026-01-07 | 100 | 8331 | 149 | 874 | 62 | 11933 |
+| last720d | 2025-01-12 | 100 | 8331 | 149 | 874 | 62 | 10211 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [hyperframes-agent-plugin.json](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-agent-plugin.json) | 421 B | `other` |
-| [hyperframes-agent-plugin.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-agent-plugin.sha256) | 95 B | `other` |
-| [hyperframes-agent-plugin.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-agent-plugin.zip) | 2.3 MiB | `other` |
-| [hyperframes-lambda-handler.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-lambda-handler.sha256) | 97 B | `other` |
-| [hyperframes-lambda-handler.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-lambda-handler.zip) | 126.5 MiB | `other` |
-| [hyperframes-lambda-video-arm64.oci.tar](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-lambda-video-arm64.oci.tar) | 378.2 MiB | `other` |
-| [hyperframes-lambda-video-arm64.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.85/hyperframes-lambda-video-arm64.sha256) | 105 B | `other` |
+| [hyperframes-agent-plugin.json](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-agent-plugin.json) | 421 B | `other` |
+| [hyperframes-agent-plugin.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-agent-plugin.sha256) | 95 B | `other` |
+| [hyperframes-agent-plugin.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-agent-plugin.zip) | 2.3 MiB | `other` |
+| [hyperframes-lambda-handler.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-lambda-handler.sha256) | 97 B | `other` |
+| [hyperframes-lambda-handler.zip](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-lambda-handler.zip) | 126.5 MiB | `other` |
+| [hyperframes-lambda-video-arm64.oci.tar](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-lambda-video-arm64.oci.tar) | 378.2 MiB | `other` |
+| [hyperframes-lambda-video-arm64.sha256](https://github.com/heygen-com/hyperframes/releases/download/v0.10.87/hyperframes-lambda-video-arm64.sha256) | 105 B | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ hyperframes 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:30:57Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:05:05Z._
